@@ -7,8 +7,8 @@ export default function Layout() {
   const [open, setOpen] = useState(false)
   useEffect(() => {
     window.scrollTo(0, 0); setOpen(false)
-    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { threshold: 0.1 })
-    document.querySelectorAll('main section').forEach(el => { el.classList.add('reveal'); io.observe(el) })
+    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { rootMargin: '0px 0px -8% 0px' })
+    document.querySelectorAll('main section:not(.timeline), main .pop').forEach(el => { el.classList.add('reveal'); io.observe(el) })
     return () => io.disconnect()
   }, [pathname])
   return (<>

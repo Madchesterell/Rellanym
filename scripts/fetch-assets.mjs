@@ -1,14 +1,29 @@
-// Mengunduh aset asli dari Framer ke public/. Nama lokal = ID asli.
-import { mkdir, writeFile, access } from 'node:fs/promises'
-const img = ['CEC0DfJIszNH9iKcmP71wbxt8gM','pr0Irb6Ov7j671lpMdTzLg5xhM','Yhv87BfeY7h318lhFY5QeaYJuTw','dPleAFFRPqSmS7Tj7XE2z5Mo2T0','vFL0H2I6nnYME6IPxD7Vg10Jltc']
-const vid = ['EEcRXAVo5I7vLjTmfmsFHJHWP4','2xAQX7TkHsJHuxZmohAyO8aWJSU','2lZgFvravpnjvAwT3Cr7dddr7Uc']
-const list = [...img.map(i => [`images/${i}.png`, `images/${i}.png`]), ...vid.map(v => [`videos/${v}.mp4`, `assets/${v}.mp4`])]
-for (const [out, src] of list) {
-  const file = `public/${out}`
-  try { await access(file); continue } catch {}
-  const res = await fetch(`https://framerusercontent.com/${src}`)
-  if (!res.ok) { console.error('GAGAL', src, res.status); process.exitCode = 1; continue }
-  await mkdir(file.slice(0, file.lastIndexOf('/')), { recursive: true })
-  await writeFile(file, Buffer.from(await res.arrayBuffer()))
-  console.log('OK', file)
+// Unduh aset Framer lalu perkecil: gambar ke WebP, video ke H.264 960px.
+import { mkdir, writeFile, access, rm } from 'node:fs/promises'
+import { execFileSync } from 'node:child_process'
+import sharp from 'sharp'
+import ffmpeg from 'ffmpeg-static'
+const img = { CEC0DfJIszNH9iKcmP71wbxt8gM: 800, pr0Irb6Ov7j671lpMdTzLg5xhM: 200, Yhv87BfeY7h318lhFY5QeaYJuTw: 200, dPleAFFRPqSmS7Tj7XE2z5Mo2T0: 200, vFL0H2I6nnYME6IPxD7Vg10Jltc: 200 }
+const vid = ['EEcRXAVo5I7vLjTmfmsFHJHWP4', '2xAQX7TkHsJHuxZmohAyO8aWJSU', '2lZgFvravpnjvAwT3Cr7dddr7Uc']
+const exists = f => access(f).then(() => true, () => false)
+async function get(path) {
+  const res = await fetch(`https://framerusercontent.com/${path}`)
+  if (!res.ok) throw new Error(`${path} ${res.status}`)
+  return Buffer.from(await res.arrayBuffer())
+}
+await mkdir('public/images', { recursive: true }); await mkdir('public/videos', { recursive: true })
+for (const [id, width] of Object.entries(img)) {
+  const out = `public/images/${id}.webp`
+  if (await exists(out)) continue
+  await sharp(await get(`images/${id}.png`), { limitInputPixels: false }).resize({ width, withoutEnlargement: true }).webp({ quality: 82 }).toFile(out)
+  console.log('OK', out)
+}
+for (const id of vid) {
+  const out = `public/videos/${id}.mp4`, tmp = `${id}.tmp.mp4`
+  if (await exists(out)) continue
+  await writeFile(tmp, await get(`assets/${id}.mp4`))
+  execFileSync(ffmpeg, ['-v', 'error', '-y', '-i', tmp, '-vf', "scale='min(960,iw)':-2", '-c:v', 'libx264', '-crf', '28', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-movflags', '+faststart', out])
+  execFileSync(ffmpeg, ['-v', 'error', '-y', '-i', out, '-frames:v', '1', `public/images/${id}.webp`])
+  await rm(tmp)
+  console.log('OK', out)
 }

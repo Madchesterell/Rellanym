@@ -6,7 +6,6 @@ import Experience from './pages/Experience'
 import Works from './pages/Works'
 import Contact from './pages/Contact'
 import { SocialStudy } from './pages/Details'
-import Projects from './pages/Projects'
 import ProjectDetail from './pages/ProjectDetail'
 import { projects } from './data/projects'
 export default function App() {
@@ -16,7 +15,7 @@ export default function App() {
     <Route path="experience" element={<Experience />} />
     <Route path="page" element={<Works />} />
     <Route path="page-2" element={<SocialStudy />} />
-    <Route path="projects" element={<Projects />} />
+    <Route path="projects" element={<Navigate to="/page" replace />} />
     {projects.map(p => <Route key={p.slug} path={p.slug} element={<ProjectDetail project={p} />} />)}
     <Route path="contact" element={<Contact />} />
     <Route path="*" element={<Navigate to="/" replace />} />

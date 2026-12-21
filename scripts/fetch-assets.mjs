@@ -23,7 +23,7 @@ for (const id of vid) {
   if (await exists(out)) continue
   await writeFile(tmp, await get(`assets/${id}.mp4`))
   execFileSync(ffmpeg, ['-v', 'error', '-y', '-i', tmp, '-vf', "scale='min(960,iw)':-2", '-c:v', 'libx264', '-crf', '28', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-movflags', '+faststart', out])
-  execFileSync(ffmpeg, ['-v', 'error', '-y', '-i', out, '-frames:v', '1', `public/images/${id}.webp`])
+  execFileSync(ffmpeg, ['-v', 'error', '-y', '-ss', '1', '-i', out, '-frames:v', '1', `public/images/${id}.webp`])
   await rm(tmp)
   console.log('OK', out)
 }

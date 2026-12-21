@@ -11,12 +11,13 @@ export const education = [
   ['Sdn Kaibon 03 · 2017 - 2022','Dasar pendidikan umum yang menumbuhkan rasa ingin tahu dan kebiasaan belajar hal baru.']
 ]
 export const experiences = [
-  ['FILM PENDEK','FLS3N & Klungkung Festival · Sutradara','Mei - Juni 2026','Membangun film pendek dari nol hingga selesai produksi, dengan fokus pada cerita yang mudah dipahami dan proses kerja tim yang solid. Berkolaborasi dengan sesama kru untuk mewujudkan ide menjadi karya nyata di FLS3N Kota Madiun dan Festival Klungkung sebuah pengalaman berharga meski belum membawa pulang juara.'],
+  ['Pendidikan Animasi','SMK Negeri 4 Madiun · Jurusan Animasi','2025 - Sekarang','Belajar produksi animasi 3D dari konsep hingga render, sekaligus mengasah desain grafis.'],
   ['Social Media Design','Ikrar Sempat, Mpk Anargya, Skapa Futsal · Graphic Designer','2025 - Sekarang','Membangun identitas visual media sosial untuk berbagai organisasi dan ekstrakuliler, dengan fokus pada desain yang menarik dan pesan yang tersampaikan dengan jelas untuk menghadirkan konten yang konsisten dan mudah diingat.'],
+  ['FILM PENDEK','FLS3N & Klungkung Festival · Sutradara','Mei - Juni 2026','Membangun film pendek dari nol hingga selesai produksi, dengan fokus pada cerita yang mudah dipahami dan proses kerja tim yang solid. Berkolaborasi dengan sesama kru untuk mewujudkan ide menjadi karya nyata di FLS3N Kota Madiun dan Festival Klungkung sebuah pengalaman berharga meski belum membawa pulang juara.'],
   ['Pramagang','Hompimpa Animworks · 3D Animator','Agustus - Oktober 2026','Selama pramagang di Hompimpa Animworks, saya diberi tugas-tugas 3D Animate dengan deadline layaknya alur kerja studio sesungguhnya, didampingi mentor yang membimbing setiap tahap pengerjaan. Pengalaman ini mengajarkan disiplin kerja dan cara menerima serta menindaklanjuti feedback secara profesional.']
 ]
 export const others = [
-  ['Ketua 2 Mpk 2025-2026','Memimpin program kerja MPK periode 2024-2025, memastikan koordinasi antar divisi berjalan lancar dan setiap kegiatan terlaksana sesuai rencana.'],
+  ['Ketua 2 Mpk 2025-2026','Memimpin program kerja MPK periode 2025-2026, memastikan koordinasi antar divisi berjalan lancar dan setiap kegiatan terlaksana sesuai rencana.'],
   ['Putra 1 Sempat Kota Madiun','Terpilih sebagai Putra 1 Sempat Kota Madiun setelah melalui rangkaian seleksi yang menguji kepercayaan diri, wawasan, dan kemampuan di depan publik.'],
   ['Mengikuti Beberapa Ekstrakulikuler','Terlibat aktif di berbagai ekstrakurikuler sekolah, memanfaatkan waktu di luar kelas untuk mengembangkan minat dan bekerja sama dalam tim yang beragam.']
 ]

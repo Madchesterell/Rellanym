@@ -27,3 +27,7 @@ for (const id of vid) {
   await rm(tmp)
   console.log('OK', out)
 }
+// Gambar Beranda sendiri: taruh public/images/hero.png atau hero.jpg.
+for (const f of ['public/images/hero.png', 'public/images/hero.jpg']) {
+  if (await exists(f)) { await sharp(f).rotate().resize({ width: 800, withoutEnlargement: true }).webp({ quality: 82 }).toFile('public/images/CEC0DfJIszNH9iKcmP71wbxt8gM.webp'); break }
+}

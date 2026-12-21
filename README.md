@@ -10,16 +10,11 @@
 2. Settings > Pages > Source: **GitHub Actions**.
 3. Form (opsional): buat endpoint di Formspree, tambahkan variabel Actions `VITE_FORM_ENDPOINT`.
 
-## Status audit (dari teks HTML, sebagian salinan tersimpan)
-Terverifikasi: teks, rute, tautan, ID sebagian aset.
-BELUM terverifikasi: warna, font, layout, ukuran, semua animasi (termasuk kecepatan marquee), hover, navbar mobile, field form, posisi tiap video.
+## Menambah karya
+Edit `src/data/projects.js`. Gambar taruh di `public/projects/`, lalu isi `media: { image: 'projects/nama.webp' }`.
 
-## Aset/konten yang kurang
-- Thumbnail proyek (beranda, Karya, Orbit Studies) dan font.
-- Tautan LinkedIn (di situs asli tidak tampak bertautan).
-- Halaman/video Animasi Fundamental, Animasi Spider, Media Sosial, dan isi Motion Grafis selain video.
-
-## Temuan di situs asli
-- "Lihat Projects" menuju /projects, menu Karya ada yang ke /page. Di sini keduanya ke /page.
-- Masih ada teks contoh ("Shape berwarna adalah placeholder", "Konten contoh untuk diganti").
-- MPK tertulis 2025-2026 di judul, 2024-2025 di deskripsi.
+## Status
+Dicocokkan dari rekaman 47 detik (desktop): warna, layout, navbar, crossfade, fade saat scroll, hover kartu, marquee, timeline. Font dan ukuran adalah perkiraan.
+Belum ada: media dan deskripsi 3 desain Instagram, gambar tiga HP, video showreel besar, media Fundamental/Spider, tautan LinkedIn, kartu placeholder di atas Orbit Studies.
+Belum terverifikasi: halaman Kontak, detail project, Orbit Studies, kemungkinan halaman /karya-lainnya.
+URL detail selain /animate-anby adalah buatan baru.

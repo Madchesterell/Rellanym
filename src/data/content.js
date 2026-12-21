@@ -21,3 +21,6 @@ export const others = [
   ['Putra 1 Sempat Kota Madiun','Terpilih sebagai Putra 1 Sempat Kota Madiun setelah melalui rangkaian seleksi yang menguji kepercayaan diri, wawasan, dan kemampuan di depan publik.'],
   ['Mengikuti Beberapa Ekstrakulikuler','Terlibat aktif di berbagai ekstrakurikuler sekolah, memanfaatkan waktu di luar kelas untuk mengembangkan minat dan bekerja sama dalam tim yang beragam.']
 ]
+// Keterangan logo software, urutannya sama dengan daftar `software` di atas.
+// Contoh: { name: 'Blender', skills: '3D Animation' }. Yang null tidak diberi keterangan.
+export const softwareInfo = [null, null, null, null]

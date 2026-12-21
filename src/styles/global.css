@@ -84,3 +84,9 @@ footer.pop-footer { flex-wrap:wrap; gap:20px; border-top:3px solid var(--teal) }
 footer strong { font-size:28px } footer p { margin:0 } footer nav { display:flex; flex-wrap:wrap; gap:4px 16px } footer nav a { display:inline-block; padding:8px 0 }
 footer .icons a { display:grid; place-items:center; width:44px; height:44px }
 @media (prefers-reduced-motion:reduce) { .hero>* { animation:none } .card:hover,.card:hover img { scale:1; transform:none } }
+.reel .frame video,.reel .frame img { width:100%; aspect-ratio:16/9; object-fit:contain }
+.reel button { position:relative; display:block; width:100%; padding:0; border:0; background:none; cursor:pointer }
+.reel i { position:absolute; inset:0; margin:auto; width:76px; height:76px; display:grid; place-items:center; border-radius:50%; background:var(--accent); color:#fff; transition:scale .25s } .reel button:hover i,.reel button:focus-visible i { scale:1.12 }
+dl { display:flex; flex-wrap:wrap; gap:16px 40px } dt { font-weight:700; color:var(--accent) } dd { margin:0 }
+figure { margin:0 } figure img,figure video { width:100%; border-radius:14px }
+.skills { display:flex; flex-wrap:wrap; gap:16px; padding:0; list-style:none } .skills li { display:flex; gap:12px; align-items:center; background:#fff; border-radius:20px; padding:14px 20px } .skills img { width:44px; height:44px; object-fit:contain } .skills p { margin:0 }

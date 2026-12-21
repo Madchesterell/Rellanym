@@ -31,3 +31,5 @@ for (const id of vid) {
 for (const f of ['public/images/hero.png', 'public/images/hero.jpg']) {
   if (await exists(f)) { await sharp(f).rotate().resize({ width: 800, withoutEnlargement: true }).webp({ quality: 82 }).toFile('public/images/CEC0DfJIszNH9iKcmP71wbxt8gM.webp'); break }
 }
+// Poster showreel dibuat otomatis dari public/videos/showreel.mp4.
+if (await exists('public/videos/showreel.mp4')) execFileSync(ffmpeg, ['-v', 'error', '-y', '-ss', '1', '-i', 'public/videos/showreel.mp4', '-frames:v', '1', '-vf', "scale='min(1280,iw)':-2", 'public/images/showreel.webp'])

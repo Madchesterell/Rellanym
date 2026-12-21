@@ -1,0 +1,16 @@
+/* SEMENTARA: warna, font, dan spacing asli belum terverifikasi. Ubah di :root. */
+:root { --bg:#fff; --fg:#000; --font:system-ui,sans-serif; --max:1100px; --gap:64px }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 var(--font) }
+header, main, footer { max-width:var(--max); margin:auto; padding:20px }
+header, footer, nav { display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between }
+a { color:inherit } nav a.active { font-weight:700 }
+section { margin-bottom:var(--gap) }
+img, video { display:block; max-width:100%; height:auto }
+.btn { display:inline-block; padding:10px 20px; border:1px solid; background:none; color:inherit; font:inherit; text-decoration:none; cursor:pointer }
+.stats { display:flex; flex-wrap:wrap; gap:32px; list-style:none; padding:0 }
+form { display:grid; gap:12px; max-width:480px } input, textarea { font:inherit; padding:10px }
+.marquee { overflow:hidden } .marquee div { display:flex; width:max-content; animation:scroll 20s linear infinite }
+.marquee img { width:96px; margin-right:48px; object-fit:contain }
+@keyframes scroll { to { transform:translateX(-50%) } }
+@media (prefers-reduced-motion:reduce) { .marquee div { animation:none } }

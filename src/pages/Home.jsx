@@ -13,6 +13,6 @@ export default function Home() {
     <section><p className="eyebrow">CARA SAYA MEMBANTU</p><h2>Ide yang rapi, pengalaman yang ramah.</h2>
       <div className="grid"><article className="box"><h3>3D Animator</h3><p>Animasi 3D yang hidup dan mudah dinikmati, dibangun dengan detail yang terasa manusiawi.</p></article><article className="box"><h3>Graphic Designer</h3><p>Desain visual yang tajam dan mudah diaplikasikan, dibuat dengan detail yang terasa manusiawi.</p></article></div></section>
     <section><h2>Beberapa Karya pilihan.</h2><Link className="more" to="/page">Lihat Semua Karya→</Link>
-      <Cards items={projects.filter(p => p.featured)} /></section>
+      <Cards items={projects.filter(p => p.archive === false)} /></section>
   </>)
 }

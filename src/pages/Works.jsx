@@ -1,19 +1,23 @@
-import { useState } from 'react'
+import { useEffect } from 'react'
+import { useLocation, useSearchParams } from 'react-router-dom'
 import Cards from '../components/Cards'
 import Showreel from '../components/Showreel'
 import { projects, categories } from '../data/projects'
+const pick = ['animate-anby', 'desain-instagram-mpk-anargya', 'desain-instagram-skapa-futsal', 'desain-instagram-ikrar-sempat']
+const featured = [...pick.map(s => projects.find(p => p.slug === s)), { slug: 'lainnya', to: '/page?k=KARYA+LAINNYA', state: 'arsip', category: 'KARYA', title: 'Karya Lainnya' }]
 export default function Works() {
-  const [open, setOpen] = useState(false)
-  const [cat, setCat] = useState('')
+  // Kategori disimpan di URL supaya tombol kembali browser tetap bekerja.
+  const [q, setQ] = useSearchParams()
+  const cat = categories.find(c => c === q.get('k'))
+  const go = c => setQ(c ? { k: c } : {}, { preventScrollReset: true })
+  const { key, state } = useLocation()
+  useEffect(() => { if (state === 'arsip') document.querySelector('.archive').scrollIntoView() }, [key, state])
   return (<>
-    <section><h1>Karya</h1><p>Eksplorasi bentuk, gerak, dan identitas visual.</p></section>
+    <section><p className="eyebrow">03 / WORKS</p><h1>Selected Works.</h1><p>Project yang saya buat dengan rasa ingin tahu.</p><Cards items={featured} /></section>
     <Showreel />
-    <section><h2>Karya Unggulan</h2><Cards items={projects.filter(p => p.featured)} /></section>
-    <section className="all"><h2>Semua Karya</h2>
-      <button className="btn" aria-expanded={open} aria-controls="semua" onClick={() => setOpen(!open)}>{open ? 'Tutup Karya' : 'Lihat Semua Karya'}</button>
-      <div id="semua" className={open ? 'fold open' : 'fold'}><div>
-        <div className="filters">{['', ...categories].map(c => <button key={c} aria-pressed={cat === c} onClick={() => setCat(c)}>{c || 'SEMUA'}</button>)}</div>
-        <Cards items={projects.filter(p => !cat || p.category === cat)} />
-      </div></div></section>
+    <section className="archive"><h2>All My Works.</h2><p>Dari ide awal sampai hasil akhir. Pilih satu bidang untuk dijelajahi.</p>
+      <div className={cat ? 'panels picked' : 'panels'}>{categories.map((c, i) => <button key={c} aria-pressed={cat === c} onClick={() => go(cat === c ? '' : c)}><span>0{i + 1}</span><b>{c}</b></button>)}</div>
+      {cat && <div className="gallery" key={cat}><button className="btn" onClick={() => go('')}>Kembali ke kategori</button><Cards items={projects.filter(p => p.category === cat && p.archive !== false)} /></div>}
+    </section>
   </>)
 }

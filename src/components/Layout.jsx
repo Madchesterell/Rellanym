@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Menu, X, MessageCircle, Mail, Instagram, ArrowUp } from 'lucide-react'
 import { NavLink, Link, Outlet, useLocation } from 'react-router-dom'
-import Cursor from './Cursor'
 import { nav, social } from '../data/content'
 export default function Layout() {
   const { pathname } = useLocation()
@@ -13,7 +12,6 @@ export default function Layout() {
     return () => io.disconnect()
   }, [pathname])
   return (<>
-    <Cursor />
     <header><Link to="/">Hallo, Kamu!</Link><button className="burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button><nav className={open ? 'open' : ''}>{nav.map(([to, t]) => <NavLink key={to} to={to} end>{t}</NavLink>)}</nav></header>
     <main key={pathname}><Outlet /></main>
     <footer className="pop-footer">

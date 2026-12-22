@@ -2,25 +2,25 @@
 // Bagian yang disarankan: Gagasan Awal, Pemikiran, Proses, Tantangan, Hasil, Refleksi.
 export const stories = {
   'zeus-animation-test': [
-    ['Gagasan Awal', 'Proyek ini lahir dari satu tujuan yang jelas: menjadi syarat agar saya bisa PKL di Zeus Animation. Jadi ini bukan sekadar latihan, ini tes yang perlu saya selesaikan dengan baik.'],
-    ['Pemikiran', 'Tes ini terdiri dari tiga tugas, jadi saya tidak mengerjakannya sekaligus. Saya mencicilnya, dimulai dari tugas yang paling sulit lalu turun sampai yang paling mudah.'],
-    ['Tantangan', 'Bagian tersulit adalah membuat karakter terasa hidup. Gerakan yang benar saja belum cukup. Saya mengatasinya dengan belajar dari tutorial, lalu langsung menerapkannya pada animasi saya sendiri.'],
-    ['Hasil', 'Ini hasil akhirnya.', 'videos'],
-    ['Refleksi', 'Dari proyek ini saya belajar banyak tentang walk cycle dan run cycle, dan juga tentang mengatur waktu.']
+    ['Gagasan Awal', 'Proyek ini merupakan rangkaian tes animasi sebagai salah satu persyaratan untuk mengikuti praktik kerja lapangan di Zeus Animation. Saya memandangnya sebagai kesempatan untuk menunjukkan kemampuan dasar animasi sekaligus mengukur kesiapan saya menghadapi standar kerja di lingkungan industri kreatif.'],
+    ['Pemikiran', 'Tes terdiri dari tiga tugas. Agar pengerjaan lebih terarah, saya membaginya menjadi beberapa tahap dan memprioritaskan tugas yang saya anggap paling menantang. Pendekatan bertahap ini membantu saya menjaga fokus, mengevaluasi progres, dan mengelola waktu pengerjaan.'],
+    ['Tantangan', 'Tantangan utama saya adalah membuat gerakan karakter terasa natural dan meyakinkan, bukan sekadar menyelesaikan rangkaian pose. Untuk memperdalam pemahaman, saya mempelajari tutorial sebagai referensi, kemudian menerapkan dan menyesuaikan teknik yang dipelajari ke dalam animasi yang sedang dikerjakan.'],
+    ['Hasil', 'Rangkaian berikut menampilkan hasil dari tiga latihan animasi yang saya kerjakan sebagai bagian dari tes.', 'videos'],
+    ['Refleksi', 'Melalui proyek ini, saya memperoleh pemahaman yang lebih baik mengenai prinsip walk cycle dan run cycle. Saya juga belajar bahwa kualitas hasil sangat dipengaruhi oleh perencanaan, konsistensi latihan, dan pengelolaan waktu. Pengalaman ini menjadi dasar untuk mengembangkan ketelitian serta kemampuan teknis pada proyek animasi berikutnya.']
   ],
   'hompimpa-animworks-test': [
-    ['Gagasan Awal', 'Tes ini juga menjadi syarat untuk PKL, kali ini di Hompimpa Animworks.'],
-    ['Pemikiran', 'Saya menyelesaikan tugas yang diberikan satu per satu, tanpa melompat-lompat.'],
-    ['Tantangan', 'Yang paling sulit adalah membuat animasi tetap sesuai dengan brief yang diberikan. Saya mengatasinya dengan belajar dari tutorial, lalu menerapkannya langsung pada animasi saya.'],
-    ['Hasil', 'Ini hasil akhirnya.', 'videos'],
-    ['Refleksi', 'Proyek ini mengajarkan saya soal mengatur waktu dan bekerja sama dalam tim.']
+    ['Gagasan Awal', 'Proyek ini merupakan tes animasi yang saya kerjakan sebagai salah satu persyaratan untuk mengikuti praktik kerja lapangan di Hompimpa Animworks. Saya menjadikannya kesempatan untuk memahami kebutuhan brief dan menunjukkan kemampuan dalam menerjemahkan instruksi menjadi karya animasi.'],
+    ['Pemikiran', 'Saya menyusun pengerjaan berdasarkan urutan tugas yang diberikan. Setiap bagian diselesaikan secara bertahap agar perhatian tetap terarah pada kebutuhan masing-masing tugas dan proses pengerjaan dapat dipantau dengan lebih teratur.'],
+    ['Tantangan', 'Tantangan yang saya hadapi adalah menjaga hasil animasi agar tetap sesuai dengan brief. Ketika menemukan bagian yang belum saya kuasai, saya mencari referensi melalui tutorial, mempelajari langkah-langkahnya, lalu menerapkannya secara langsung pada pekerjaan.'],
+    ['Hasil', 'Berikut dokumentasi hasil dari rangkaian tugas animasi yang saya kerjakan.', 'videos'],
+    ['Refleksi', 'Proyek ini memperkuat pemahaman saya tentang pentingnya membaca brief dengan cermat, mengatur waktu, dan menyelesaikan pekerjaan secara sistematis. Saya juga menyadari bahwa proses produksi kreatif membutuhkan komunikasi serta kesiapan untuk bekerja sama dengan orang lain.']
   ],
   'tugas-akhir-kelas-11': [
-    ['Gagasan Awal', 'Ini tugas akhir kelas 11, sebelum saya berangkat PKL.'],
-    ['Pemikiran', 'Saya mengerjakannya sebagai satu tim bersama teman-teman satu kelompok.'],
-    ['Tantangan', 'Yang paling sulit adalah menyelesaikan pekerjaan tepat waktu sambil tetap sesuai dengan brief awal. Saya mengatasinya dengan percaya pada kemampuan rekan satu tim, dan mencari referensi supaya tidak stuck.'],
-    ['Hasil', 'Ini hasil akhirnya.', 'videos'],
-    ['Refleksi', 'Dari proyek ini saya belajar mengatur waktu, bekerja sama dalam tim, dan memimpin.']
+    ['Gagasan Awal', 'Proyek ini merupakan tugas akhir kelas 11 yang dikerjakan sebelum saya memulai praktik kerja lapangan. Tugas ini menjadi kesempatan untuk menerapkan kemampuan yang telah dipelajari sekaligus mengolah sebuah pekerjaan kreatif melalui proses kolaborasi.'],
+    ['Pemikiran', 'Pengerjaan dilakukan bersama teman-teman dalam satu kelompok. Kami mengerjakan proyek sebagai sebuah tim, sehingga pembagian tanggung jawab dan koordinasi menjadi bagian penting agar setiap pekerjaan dapat bergerak menuju tujuan yang sama.'],
+    ['Tantangan', 'Tantangan terbesar adalah menjaga agar seluruh pekerjaan selesai tepat waktu tanpa keluar dari brief awal. Untuk mengatasinya, saya berusaha mempercayai kemampuan anggota tim, mencari referensi ketika menemui hambatan, dan tetap berfokus pada target yang telah ditentukan.'],
+    ['Hasil', 'Berikut rangkaian dokumentasi hasil akhir proyek tugas akhir kelas 11.', 'videos'],
+    ['Refleksi', 'Dari proyek ini, saya belajar bahwa keberhasilan produksi tidak hanya bergantung pada kemampuan teknis, tetapi juga pada pengelolaan waktu, koordinasi, dan kepercayaan dalam tim. Pengalaman menjalankan tanggung jawab serta memimpin proses kerja membantu saya memahami pentingnya mengambil keputusan dan menjaga kolaborasi hingga proyek selesai.']
   ],
   'film-pendek': [
     ['Gagasan Awal', 'Saya membangun film pendek ini dari nol hingga selesai produksi, untuk dibawa ke FLS3N Kota Madiun dan Festival Klungkung.'],

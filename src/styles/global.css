@@ -138,3 +138,5 @@ html { scrollbar-gutter:stable } html:has(dialog[open]) { overflow:hidden }
 .chapter h3 { margin:0; font-size:24px }
 @media (prefers-reduced-motion:reduce) { .modal[open],.modal::backdrop,.phones button { animation:none; transition:none } }
 .archive { margin-top:56px }
+.more-videos { grid-column:1/-1; display:grid; gap:20px; margin-top:16px } .more-videos figcaption { margin-top:6px; font-size:13px; color:var(--teal) }
+.hero-video { margin:0 } .hero-video figcaption { margin-top:6px; font-size:13px; color:var(--teal) } .more-videos figcaption,.hero-video figcaption { font-weight:700 }

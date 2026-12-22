@@ -33,3 +33,8 @@ for (const f of ['public/images/hero.png', 'public/images/hero.jpg']) {
 }
 // Poster showreel dibuat otomatis dari public/videos/showreel.mp4.
 if (await exists('public/videos/showreel.mp4')) execFileSync(ffmpeg, ['-v', 'error', '-y', '-ss', '1', '-i', 'public/videos/showreel.mp4', '-frames:v', '1', '-vf', "scale='min(1280,iw)':-2", 'public/images/showreel.webp'])
+// Poster untuk semua video lokal (public/videos/*.mp4).
+import { readdir } from 'node:fs/promises'
+for (const f of (await exists('public/videos') ? await readdir('public/videos') : []).filter(f => /\.(mp4|mov)$/.test(f))) {
+  execFileSync(ffmpeg, ['-v', 'error', '-y', '-ss', '1', '-i', `public/videos/${f}`, '-frames:v', '1', '-vf', "scale='min(1280,iw)':-2", `public/images/${f.replace(/\.(mp4|mov)$/, '')}.webp`])
+}

@@ -5,9 +5,9 @@
 // media: { video: 'ID' } atau { image: 'projects/nama.webp' }; kosong = belum tersedia.
 export const categories = ['3D ANIMASI', 'DESAIN GRAFIS', 'MOTION GRAFIS', 'KARYA LAINNYA']
 export const projects = [
-  { slug: 'zeus-animation-test', category: '3D ANIMASI', title: 'Zeus Animation Test' },
-  { slug: 'hompimpa-animworks-test', category: '3D ANIMASI', title: 'Hompimpa Animworks Test' },
-  { slug: 'tugas-akhir-kelas-11', category: '3D ANIMASI', title: 'Tugas Akhir Kelas 11' },
+  { slug: 'zeus-animation-test', category: '3D ANIMASI', title: 'Zeus Animation Test', year: '2026', media: { videos: ['Run Cycle', 'Walk Cycle', 'Jump Cycle'], captions: ['Run Cycle', 'Walk Cycle', 'Jump Cycle'] } },
+  { slug: 'hompimpa-animworks-test', category: '3D ANIMASI', title: 'Hompimpa Animworks Test', year: '2026', media: { videos: ['hompimpa-1', 'hompimpa-2', 'hompimpa-3', 'hompimpa-4'] } },
+  { slug: 'tugas-akhir-kelas-11', category: '3D ANIMASI', title: 'Tugas Akhir Kelas 11', year: '2026', role: 'Produser, Director, Art Director, Scriptwriting, 3D Animasi, 3D LRC, Editor', media: { videos: ['tugas-akhir-1', 'tugas-akhir-2', 'tugas-akhir-3', 'tugas-akhir-4', 'tugas-akhir-5'] } },
   { slug: 'desain-instagram-skapa-futsal', category: 'DESAIN GRAFIS', title: 'Futsal Skapa Account', media: { image: 'projects/skapa.webp' } },
   { slug: 'desain-instagram-ikrar-sempat', category: 'DESAIN GRAFIS', title: 'Ikrarsempat Account', media: { image: 'projects/ikrar.webp' } },
   { slug: 'desain-instagram-mpk-anargya', category: 'DESAIN GRAFIS', title: 'MPK Anargya', media: { image: 'projects/mpk.webp' } },
